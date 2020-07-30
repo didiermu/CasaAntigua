@@ -1,0 +1,314 @@
+.home{
+    
+
+    &--hero{
+        padding: 90px 0 0;
+        text-align: center;
+
+        h5{
+            @include h5;
+            color: $primario;
+        }
+
+        h1{
+            @include h2;
+        }
+
+        p{
+            @include h5;
+            margin: 10px auto;
+        }
+
+        &--img{
+            margin: 20px auto;
+
+            #back-circle{
+                position: absolute;
+                top: -10px;
+                left: 0;
+                right: 0;
+                z-index: -1;
+                width: 70%;
+                margin: auto;
+            }
+        }
+    }
+
+    &--nosotros{
+        @include modulos;
+        // overflow-x: hidden;
+        position: relative;
+
+        &__modulo{
+            margin: 30px -15px;
+            
+            &__img{
+                padding: 0;
+            }
+
+            &__copy{
+                margin: 30px auto 0;
+                max-width: 640px;
+            }
+
+            h3{
+                @include h3;
+                color: $secundario;
+                
+                &:after{
+                    content: "";
+                    display: block;
+                    width: 40px;
+                    height: 2px;
+                    background: $primario;
+                    margin: 20px 0;
+                    
+                }
+            }
+
+            p {
+                @include h6;
+                margin:0 0 15px;
+
+            }
+            
+        }
+    }
+
+    &--descanso{
+        h3{
+            @include h3;
+            text-align: center;
+            color: $grisOscuro;
+            
+            &:before, &:after{
+                content: "";
+                display: block;
+                width: 40px;
+                height: 2px;
+                background: $secundario;
+                margin: 20px auto;
+                
+            }
+        }
+    }
+
+    &--mezcales{
+        @include modulos;
+        // overflow-x: hidden;
+        // background: url(../img/Productos-CirculosAzul2.png) no-repeat right 10px / contain;
+        
+        h2{
+            span{
+                left: 0;
+            }
+        }
+
+        &__modulo{
+            margin: 50px -15px;
+            position: relative;
+            
+            &__title{
+                max-width: 640px;
+
+                p{
+                    max-width: 50%;
+                }
+            }
+
+            &__img{
+                position: absolute;
+                right: 0;
+                bottom: 0;
+                padding-left: 0;
+
+                .botella{
+                    position: relative;
+                    width: 100%;
+                    transform: scale(1.7) translate(40px, -10px);
+                    transform-origin: right;
+                    max-width: 150px;
+                }
+            }
+
+            .back-circulo{
+                position: absolute;
+                transform: scale(1.9);
+                z-index: -1;
+                bottom: -55px;
+                
+                &#circuloAzul{
+                    right: 0;
+                    transform-origin: right;
+                }
+
+                &#circuloAmarillo{
+                    left: 0;
+                    transform-origin: left;
+                }
+            }
+
+            &--azul{
+                .botella{
+                    @include flotando;
+                }
+            }
+
+            &--cedron{
+                display: flex;
+
+                h3{
+                    color: $primario;
+                }
+
+                .home--mezcales__modulo__title{
+                    display: flex;
+                    flex-direction: column;
+
+                    p{
+                        align-self: flex-end;
+                    }
+                }
+
+                .home--mezcales__modulo__img{
+                    left: 0;
+                    right: auto;
+
+                    .botella{
+                        transform: scale(1.7) translate(-40px, 10px);
+                        transform-origin: left;
+                        @include flotando2;
+                    }
+                }
+
+              
+            }
+        }
+    }
+
+    &--proceso{
+        @include modulos;
+        margin: 100px auto 0px;
+
+        .numeroItems{
+            display: none;
+        }
+        
+        .owl-carousel{
+            margin: 50px auto;
+
+            .owl-stage{
+                display: flex;
+                // padding-right: 80px;
+            }
+            
+
+            .owl-nav{
+                button{
+                    position: absolute;
+                    top: 50px;
+                    margin: auto;
+                    width: 15px;
+                    
+                    &:focus{
+                        outline: none;
+                    }
+
+                    &.owl-prev{
+                        left: 10px;
+                    }
+    
+                    &.owl-next{
+                        right: 10px;
+                    }
+
+                    span{
+                        font-size: 40px;
+                        color: #fff;
+                    }
+                }
+                
+            }
+
+            .item{
+                // width: 95%;
+                
+
+                h5{
+                    @include h5;
+                    position: absolute;
+                    left: 15px;
+                    top: -50px;
+                    color: #fff;
+
+                    &::after{
+                        content:"";
+                        display: block;
+                        width: 50px;
+                        height: 2px;
+                        margin: 10px 0;
+                        background: $primario;
+                    }
+                    
+                }
+
+                &__copy{
+                    padding:15px;
+                }
+
+                h3{
+                    @include h3;
+                    margin-bottom: 15px;
+                }
+
+                p{
+                    @include h6;
+                }
+            }
+            
+            img{
+                object-fit: cover;
+                object-position: top;
+                width: 100%;
+                height: 100%;
+                border-radius: 4px;
+            }
+        }
+
+        &--carrusel{
+            [class*=col-]{
+                padding: 0;
+            }    
+        }
+        
+    }
+
+    &--contacto{
+        padding: 50px 0 30px;
+        min-height: 480px;
+        background: url(../../img/contacto.png) no-repeat 80px bottom / 380px $tercero;
+        min-height: 490px;
+        @include modulos;
+        margin-bottom: 0;
+
+        h2{
+            color: #fff;
+            
+            span{
+                left: 0;
+            }
+            
+        }
+
+        form{
+            margin: 60px auto;
+            width: 100%;
+
+            .boton{
+                width: 170px;
+                margin: auto;
+                display: block;
+            }
+        }
+    }
+}
