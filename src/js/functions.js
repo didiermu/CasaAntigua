@@ -436,7 +436,7 @@ $(document).ready(function () {
 
     });
 
-    // $('#modalEdad').modal('show');
+    $('#modalEdad').modal('show');
     
 
 });

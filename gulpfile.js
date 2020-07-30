@@ -1,6 +1,7 @@
 /* ======================================================================================================
  * Plugins utilizados
  * ======================================================================================================*/
+
 var gulp = require('gulp'),
     sass = require('gulp-sass'),
     cssmin = require('gulp-cssmin'),
@@ -12,7 +13,9 @@ var gulp = require('gulp'),
     pug = require('gulp-pug'),
     imagemin = require("gulp-imagemin")
     imageminOptipng = require('imagemin-optipng'),
-    rename = require('gulp-rename');
+    rename = require('gulp-rename'),
+    webp = require("imagemin-webp"),
+    extReplace = require("gulp-ext-replace");
 
 
 
@@ -77,6 +80,24 @@ gulp.task('img', function() {
 });
 
 /* ======================================================================================================
+ * Tarea sobre imagen webp
+ * ======================================================================================================*/
+
+gulp.task("exportWebP", function() {
+    let src = "./src/img/**/*.{jpg,png}"; // Where your PNGs are coming from.
+    let dest = "./src/img/"; // Where your WebPs are going.
+  
+    return gulp.src(src)
+      .pipe(imagemin([
+        webp({
+          quality: 75
+        })
+      ]))
+      .pipe(extReplace(".webp"))
+      .pipe(gulp.dest(dest));
+  });
+
+/* ======================================================================================================
  * Tarea sobre los Scripts
  * ======================================================================================================*/
 gulp.task('scripts', function() {
@@ -117,19 +138,6 @@ gulp.task('pastefiles', function() {
     gulp.src('./src/img/**/**.*')
         .pipe(gulp.dest('./dist/img/'));
 
-    // gulp.src(['./src/pug/*.pug', '!./src/pug/includes'])
-    // .pipe(gulp.dest('./dist/'));
-
-
-    // gulp.src('./src/js/*.js')
-
-    // .pipe(uglify())
-    //     .pipe(concat('scripts.min.js'))
-    //     .pipe(gulp.dest('./dist/js'));
-
-    // gulp.pipe(concat('styles.min.css'))
-    // .pipe(gulp.dest('./dist/css/'));
-
 });
 
 
@@ -152,4 +160,4 @@ gulp.task('watch', function() {
  * Default Task
  * ======================================================================================================*/
 
-gulp.task('default', ['pug', "sass", 'scripts', "minifyCSS" , 'img' , 'browser-sync', 'pastefiles', 'watch']);
+gulp.task('default', ['pug', "sass", 'scripts', "minifyCSS" , 'img' , 'exportWebP', 'browser-sync', 'pastefiles', 'watch']);

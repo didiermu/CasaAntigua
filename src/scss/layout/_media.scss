@@ -489,6 +489,7 @@ body {
                     box-shadow: $sombraBottom;
                     width: 40px;
                     height: 40px;
+                    display: flex;
 
                     &::after{
                         color: $primario;

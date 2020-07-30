@@ -16,10 +16,14 @@ html(lang='es')
 
                     .col-12.col-lg-6.home--hero--img
                         picture
+                            source(media='(min-width: 992px)' srcset='img/BG-Hero.webp' type="image/webp")
                             source(media='(min-width: 992px)' srcset='img/BG-Hero.png')
+                            source(srcset='img/Circle.webp', type="image/webp")
                             img.img-fluid#back-circle(src="img/Circle.png" alt="")
 
-                        img.img-fluid.objetFade(src="img/hero.png", alt="")
+                        picture
+                            source(srcset='img/hero.webp' type="image/webp")
+                            img.img-fluid.objetFade(src="img/hero.png", alt="")
         
 
         section.home--nosotros
@@ -32,7 +36,9 @@ html(lang='es')
             .container-fluid
                 .row.home--nosotros__modulo.sectionFade
                     .col-12.col-lg-6.home--nosotros__modulo__img
-                        img.img-fluid.objetFade(src="img/Historia-01.jpg", alt="")
+                        picture
+                            source(srcset='img/Historia-01.webp' type="image/webp")
+                            img.img-fluid.objetFade(src="img/Historia-01.jpg", alt="")
 
                     .col-12.col-lg-6.home--nosotros__modulo__copy
                         h3.objetFade Lorem ipsum dolor sit amet, consect adipiscing elit
@@ -40,8 +46,9 @@ html(lang='es')
 
                         p.objetFade Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 
-        
-                img.img-fluid.maguey.der.objParallax(src="img/maguey1.png", alt="")
+                picture
+                    source(srcset='img/maguey1.webp' type="image/webp")
+                    img.img-fluid.maguey.der.objParallax(src="img/maguey1.png", alt="")
                 
 
             .container
@@ -53,15 +60,19 @@ html(lang='es')
             .container-fluid
                 .row.home--nosotros__modulo.sectionFade#historia2
                     .col-12.col-lg-6.home--nosotros__modulo__img
-                        img.img-fluid.objetFade(src="img/Historia-02.jpg", alt="")
+                        picture
+                            source(srcset='img/Historia-02.webp' type="image/webp")
+                            img.img-fluid.objetFade(src="img/Historia-02.jpg", alt="")
 
                     .col-12.col-lg-6.home--nosotros__modulo__copy
                         h3.objetFade Lorem ipsum dolor sit amet, consect adipiscing elit
                         p.objetFade Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi.
 
                         p.objetFade Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-
-                img.img-fluid.maguey.izq.objParallax(src="img/maguey1.png", alt="")
+                
+                picture
+                    source(srcset='img/maguey1.webp' type="image/webp")
+                    img.img-fluid.maguey.izq.objParallax(src="img/maguey1.png", alt="")
 
 
         section.home--mezcales
@@ -83,11 +94,15 @@ html(lang='es')
                         .col-6.col-lg-6.home--mezcales__modulo__img
                             
                             picture
+                                source(media='(min-width: 992px)' srcset='img/Productos-CirculosAzul.webp' type="image/webp")
                                 source(media='(min-width: 992px)' srcset='img/Productos-CirculosAzul.png')
+                                source(srcset='img/Productos-CirculosAzul2.webp' type="image/webp")
                                 img.img-fluid.back-circulo#circuloAzul(src="img/Productos-CirculosAzul2.png", alt="")
 
                             picture
+                                source(media='(min-width: 992px)' srcset='img/Natural.webp' type="image/webp")
                                 source(media='(min-width: 992px)' srcset='img/Natural.png')
+                                source(srcset='img/BotellaAzul.webp' type="image/webp")
                                 img.img-fluid.botella(src="img/BotellaAzul.png", alt="")
 
                 
@@ -103,11 +118,16 @@ html(lang='es')
                         .col-6.col-lg-6.home--mezcales__modulo__img
                             
                             picture
+                                source(media='(min-width: 992px)' srcset='img/Productos-CirculosAmarillo.webp' type="image/webp")
                                 source(media='(min-width: 992px)' srcset='img/Productos-CirculosAmarillo.png')
+
+                                source(srcset='img/Productos-CirculosAmarillo2.webp' type="image/webp")
                                 img.img-fluid.back-circulo#circuloAmarillo(src="img/Productos-CirculosAmarillo2.png", alt="")
                             
                             picture
+                                source(media='(min-width: 992px)' srcset='img/mezcal1.webp' type="image/webp")
                                 source(media='(min-width: 992px)' srcset='img/mezcal1.png')
+                                source(srcset='img/BotellaAmarilla.webp' type="image/webp")
                                 img.img-fluid.botella(src="img/BotellaAmarilla.png", alt="")
 
 
@@ -129,9 +149,11 @@ html(lang='es')
                         .swiper-wrapper.owl-carousel.owl-theme#carrusel-historia
                             .item.swiper-slide#swiper1
                                 .col-12.col-lg-6
-
-                                    img.img-fluid.d-none.d-lg-block(src="img/Proceso-01.jpg", alt="")
-                                    img.img-fluid.d-lg-none(src="img/Proceso-01M.jpg", alt="")
+                                    picture
+                                        source(media='(min-width: 992px)' srcset='img/Proceso-01.webp' type="image/webp")
+                                        source(media='(min-width: 992px)' srcset='img/Proceso-01.jpg')
+                                        source(srcset='img/Proceso-01M.webp' type="image/webp")
+                                        img.img-fluid(src="img/Proceso-01M.jpg", alt="")
                                 
                                 .col-12.col-lg-6
                                     h5#progreso1 1. Suspendisse semper
@@ -143,8 +165,12 @@ html(lang='es')
 
                             .item.swiper-slide#swiper2
                                 .col-12.col-lg-6
-                                    img.img-fluid.d-none.d-lg-block(src="img/Proceso-02.jpg", alt="")
-                                    img.img-fluid.d-lg-none(src="img/Proceso-02M.jpg", alt="")
+                                    picture
+                                        source(media='(min-width: 992px)' srcset='img/Proceso-02.webp' type="image/webp")
+                                        source(media='(min-width: 992px)' srcset='img/Proceso-02.jpg')
+                                        source(srcset='img/Proceso-02M.webp' type="image/webp")
+                                        img.img-fluid(src="img/Proceso-02M.jpg", alt="")
+                                        
 
                                 .col-12.col-lg-6
                                     h5#progreso2 2. Suspendisse semper
@@ -156,8 +182,12 @@ html(lang='es')
 
                             .item.swiper-slide#swiper3
                                 .col-12.col-lg-6
-                                    img.img-fluid.d-none.d-lg-block(src="img/Proceso-03.jpg", alt="")
-                                    img.img-fluid.d-lg-none(src="img/Proceso-03M.jpg", alt="")
+                                    
+                                    picture
+                                        source(media='(min-width: 992px)' srcset='img/Proceso-03.webp' type="image/webp")
+                                        source(media='(min-width: 992px)' srcset='img/Proceso-03.jpg')
+                                        source(srcset='img/Proceso-03M.webp' type="image/webp")
+                                        img.img-fluid(src="img/Proceso-03M.jpg", alt="")
 
                                 .col-12.col-lg-6
                                     h5#progreso3 3. Suspendisse semper
@@ -170,8 +200,11 @@ html(lang='es')
                             .item.swiper-slide#swiper4
                                 .col-12.col-lg-6
 
-                                    img.img-fluid.d-none.d-lg-block(src="img/Proceso-01.jpg", alt="")
-                                    img.img-fluid.d-lg-none(src="img/Proceso-01M.jpg", alt="")
+                                    picture
+                                        source(media='(min-width: 992px)' srcset='img/Proceso-01.webp' type="image/webp")
+                                        source(media='(min-width: 992px)' srcset='img/Proceso-01.jpg')
+                                        source(srcset='img/Proceso-01M.webp' type="image/webp")
+                                        img.img-fluid(src="img/Proceso-01M.jpg", alt="")
                                 
                                 .col-12.col-lg-6
                                     h5#progreso4 4 Suspendisse semper
@@ -208,8 +241,10 @@ html(lang='es')
         .modal.fade#modalEdad(tabindex='-1' role='dialog' data-backdrop="static")
             .modal-dialog.modal-dialog-centered.modal-lg(role='document')
                 .modal-content
+                    picture
+                        source(srcset='img/maguey1.webp' type="image/webp")
+                        img.img-fluid.maguey.izq.objParallax(src="img/maguey1.png", alt="")
 
-                    img.img-fluid.maguey.izq.objParallax(src="img/maguey1.png", alt="")
                     .modal-body
                         .container
                             .row.justify-content-center
@@ -223,15 +258,19 @@ html(lang='es')
                                     a(href="https://www.responsibility.org/", target="_blank", rel="noopener noreferrer").m-auto
                                         input.boton.btnOutline(type="button", value="NO")
 
-
-                    img.img-fluid.maguey.der.objParallax(src="img/maguey1.png", alt="")
+                    picture
+                        source(srcset='img/maguey1.webp' type="image/webp")
+                        img.img-fluid.maguey.der.objParallax(src="img/maguey1.png", alt="")
 
 
         .modal.fade#modalContacto(tabindex='-1' role='dialog')
             .modal-dialog.modal-dialog-centered.modal-lg(role='document')
                 .modal-content
                     
-                    img.img-fluid.maguey.izq.objParallax(src="img/maguey1.png", alt="")
+                    picture
+                        source(srcset='img/maguey1.webp' type="image/webp")
+                        img.img-fluid.maguey.izq.objParallax(src="img/maguey1.png", alt="")
+
                     .modal-body
                         .container
                             .row
@@ -241,5 +280,7 @@ html(lang='es')
 
                                 .col-12
                                     input.boton.btnOutline(type="button", value="CONTINUAR", data-dismiss='modal' aria-label='Salir')
-
-                    img.img-fluid.maguey.der.objParallax(src="img/maguey1.png", alt="")
+                    
+                    picture
+                        source(srcset='img/maguey1.webp' type="image/webp")
+                        img.img-fluid.maguey.der.objParallax(src="img/maguey1.png", alt="")

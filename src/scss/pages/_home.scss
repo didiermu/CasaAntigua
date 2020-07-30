@@ -1,5 +1,12 @@
 .home{
     
+    // .no-webp .elementWithBackgroundImage {
+    //     background-image: url("image.jpg");
+    //   }
+      
+    //   .webp .elementWithBackgroundImage{
+    //     background-image: url("image.webp");
+    //   }
 
     &--hero{
         padding: 90px 0 0;
@@ -190,7 +197,7 @@
         @include modulos;
         margin: 100px auto 0px;
 
-        .numeroItems{
+        .numeroItems, .swiper-button-next, .swiper-button-prev{
             display: none;
         }
         
