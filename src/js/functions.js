@@ -4,43 +4,43 @@ $(document).ready(function () {
 
     /// REMPLAZAR IMG WEBP POR ORIGINAL
 
-    function replaceWebpPng() {
-        var ua = navigator.userAgent.toLowerCase();
-        if (ua.indexOf('safari') != -1) {
+    // function replaceWebpPng() {
+    //     var ua = navigator.userAgent.toLowerCase();
+    //     if (ua.indexOf('safari') != -1) {
             
-            if (ua.indexOf('chrome') > -1) {
-                // console.log("chrome") // Chrome
-            } else {
-                // console.log("safari") // Safari
+    //         if (ua.indexOf('chrome') > -1) {
+    //             // console.log("chrome") // Chrome
+    //         } else {
+    //             // console.log("safari") // Safari
 
-                $("img").each(function () {
-                    var oldSrc = $(this).attr("src").replace("webp", "png");
-                    $(this).attr("src", oldSrc);
-                });
+    //             $("img").each(function () {
+    //                 var oldSrc = $(this).attr("src").replace("webp", "png");
+    //                 $(this).attr("src", oldSrc);
+    //             });
     
                 
-                // $("img").each(function () {
-                //     var oldSrc = $(this).attr("src").replace("webp", "png"),
-                //         imgPng = $(this).attr("src").split(".").pop();
+    //             // $("img").each(function () {
+    //             //     var oldSrc = $(this).attr("src").replace("webp", "png"),
+    //             //         imgPng = $(this).attr("src").split(".").pop();
                     
-                //     $(this).attr("src", oldSrc);
-                //     console.log(imgPng);
+    //             //     $(this).attr("src", oldSrc);
+    //             //     console.log(imgPng);
 
-                //     if (imgPng == "png") {
-                //         if ($(this).onerror == null) {
-                //             // var newSrc = $(this).attr("src").replace("png", "jpg");
-                //             // $(this).attr("src", newSrc);
-                //             $(this).css("border", "1px solid red")
+    //             //     if (imgPng == "png") {
+    //             //         if ($(this).onerror == null) {
+    //             //             // var newSrc = $(this).attr("src").replace("png", "jpg");
+    //             //             // $(this).attr("src", newSrc);
+    //             //             $(this).css("border", "1px solid red")
                             
-                //         }
-                //     }
+    //             //         }
+    //             //     }
                     
-                // });
-            }
-        }
-    }
+    //             // });
+    //         }
+    //     }
+    // }
 
-    replaceWebpPng();
+    // replaceWebpPng();
 
     // REGISTER SLIDE
     
@@ -122,7 +122,7 @@ $(document).ready(function () {
         function sectionFade() {
             var sectionFade = $(".sectionFade");
             sectionFade.each(function () {
-                var posSection = $(this).offset().top - 450;
+                var posSection = $(this).offset().top - 700;
                 var scrolleo = $(window).scrollTop();
  
                 if (scrolleo > posSection) {
@@ -264,7 +264,7 @@ $(document).ready(function () {
             // console.log(itemsProgreso);
 
             // var menu = [itemsProgreso];
-            var menu = ["1. Suspendisse semper","2. Suspendisse semper","3. Suspendisse semper", "4. Suspendisse semper"]
+            var menu = ["1. Cultivo y cosecha: ","2. Selección de materia prima:","3. Corte de la piña:", "4. Traslado:", "5. Cocimiento:", "6. Molienda:", "7. Fermentación:", "8. Destilación:"]
 
             var swiper = new Swiper('.swiper-container', {
                 direction: 'vertical',

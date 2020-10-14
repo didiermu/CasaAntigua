@@ -393,6 +393,7 @@ body {
                         .numeroItems{
                             position: absolute;
                             right: 50px;
+                            top: -90px;
                             z-index: 9;
 
                             h5{
@@ -577,6 +578,15 @@ body {
     @media (min-width:1600px) {
 
         .home{
+            &--hero{
+                &--img{
+                    #back-circle{
+                        max-width: 1920px;
+                    }
+                }
+            }
+            
+
             &--nosotros{
                 &__modulo{
                     &__copy{
@@ -587,6 +597,12 @@ body {
 
             &--mezcales{
                 &__modulo{
+                    &__img{
+                        .botella {
+                            transform: scale(1.2) translate(calc(-80px - 400 * ((100vw - 1440px)/ 1920)),calc(150px + 500 * ((100vw - 1440px)/ 1920)));
+                        }
+                    } 
+
                     &__title{
                         max-width: 40%;
                         transform: translateX(-160px);
@@ -597,7 +613,27 @@ body {
                             transform: translateX(160px);
                         }
                     }
+
+                    .back-circulo{
+                        &#circuloAzul{
+                            transform: scale(2) translate(calc(-30px - 320 * ((100vw - 1440px) / 1920)) , calc(300px + 900 * ((100vw - 1440px) / 1920)));
+                        }
+        
+                        &#circuloAmarillo{
+                            transform:scale(1.4) translate(calc(30px + 800 * ((100vw - 1440px) / 1920)) , calc(150px + 800 * ((100vw - 1440px) / 1920)));
+                        }
+                    }
                 }
+            }
+
+            
+
+            &--proceso{
+
+                .swiper-container{
+                    height: 600px;
+                }
+
             }
         }
         

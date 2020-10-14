@@ -266,6 +266,7 @@
                 h3{
                     @include h3;
                     margin-bottom: 15px;
+                    display: none;
                 }
 
                 p{
@@ -296,7 +297,7 @@
         background: url(../../img/contacto.png) no-repeat 80px bottom / 380px $tercero;
         min-height: 490px;
         @include modulos;
-        margin-bottom: 0;
+        margin: 0 auto;
 
         h2{
             color: #fff;
